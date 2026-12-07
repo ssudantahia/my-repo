@@ -4,7 +4,7 @@ on:
   push:
     branches: [ "main" ]
   schedule:
-    - cron: "*/99 * * * *" # Refresh otomatis tiap 99 menit
+    - cron: "0 */3 * * *" # Refresh otomatis tiap 3 jam
   workflow_dispatch:       # Jalankan manual lewat tab Actions
 
 permissions:
