@@ -1,0 +1,43 @@
+name: Universal Markdown Bot (9-in-1)
+
+on:
+  push:
+    branches: [ "main" ]
+  schedule:
+    - cron: "*/99 * * * *" # Refresh otomatis tiap 99 menit
+  workflow_dispatch:       # Jalankan manual lewat tab Actions
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositori
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Jalankan sinkronisasi (9 Fitur)
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python .github/scripts/auto_sync.py
+          else
+            python .github/scripts/auto_sync.py --check-links
+          fi
+
+      - name: Commit dan Push perubahan
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: auto-sync markdown, youtube & stats"
+            git push
+          else
+            echo "Tidak ada perubahan."
+          fi
