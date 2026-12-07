@@ -11,6 +11,7 @@ Menampilkan maksimal 15 video terbaru dari playlist YouTube dalam bentuk grid th
 * **Penanda:**
 ```markdown
 <!-- YT_PLAYLIST:ID_PLAYLIST -->
+> Gagal memuat playlist `ID_PLAYLIST`: HTTP Error 404: Not Found
 <!-- END_YT_PLAYLIST -->
 
 ```
@@ -20,6 +21,7 @@ Menampilkan maksimal 15 video terbaru dari playlist YouTube dalam bentuk grid th
 ```markdown
 ## Video Pembelajaran
 <!-- YT_PLAYLIST:PL12345abcde -->
+> Gagal memuat playlist `PL12345abcde`: HTTP Error 404: Not Found
 <!-- END_YT_PLAYLIST -->
 
 ```
@@ -35,6 +37,7 @@ Menyalin isi file `.md` lain ke dalam file saat ini. Jika file sumber diubah dan
 * **Penanda:**
 ```markdown
 <!-- INCLUDE:path/dari/root/file.md -->
+> File `path/dari/root/file.md` tidak ditemukan.
 <!-- END_INCLUDE -->
 
 ```
@@ -44,6 +47,7 @@ Menyalin isi file `.md` lain ke dalam file saat ini. Jika file sumber diubah dan
 ```markdown
 ## Ringkasan Proyek
 <!-- INCLUDE:Data_Portofolio/file.md -->
+> File `Data_Portofolio/file.md` tidak ditemukan.
 <!-- END_INCLUDE -->
 
 ```
@@ -59,6 +63,7 @@ Membuat daftar tautan (link) otomatis ke semua file `.md` yang ada di dalam sebu
 * **Penanda:**
 ```markdown
 <!-- AUTO_INDEX:path/folder -->
+> Folder `path/folder` tidak ditemukan.
 <!-- END_AUTO_INDEX -->
 
 ```
@@ -68,6 +73,13 @@ Membuat daftar tautan (link) otomatis ke semua file `.md` yang ada di dalam sebu
 ```markdown
 ## Daftar Materi Semester 1
 <!-- AUTO_INDEX:Universitas Siber Asia/Informatika/semester_1 -->
+- [Buku Algoritma dan Pemrograman](Universitas%20Siber%20Asia/Informatika/semester_1/Buku-Algoritma_dan_Pemrograman.md)
+- [Buku Aljabar Linear](Universitas%20Siber%20Asia/Informatika/semester_1/Buku-Aljabar_Linear.md)
+- [Buku Arsitektur dan Organisasi Komputer](Universitas%20Siber%20Asia/Informatika/semester_1/Buku-Arsitektur_dan_Organisasi_Komputer.md)
+- [Buku Bahasa Inggris](Universitas%20Siber%20Asia/Informatika/semester_1/Buku-Bahasa_Inggris.md)
+- [Buku Dasar Pemrograman](Universitas%20Siber%20Asia/Informatika/semester_1/Buku-Dasar_Pemrograman.md)
+- [Buku Literasi Ai dan informasi](Universitas%20Siber%20Asia/Informatika/semester_1/Buku-Literasi_Ai_dan_informasi.md)
+- [Buku Matematika Diskrit](Universitas%20Siber%20Asia/Informatika/semester_1/Buku-Matematika_Diskrit.md)
 <!-- END_AUTO_INDEX -->
 
 ```
@@ -83,6 +95,7 @@ Menampilkan isi file kode (`.py`, `.js`, `.sql`, `.c`, `.html`, dll.) langsung k
 * **Penanda:**
 ```markdown
 <!-- CODE:path/file_kode.ext -->
+> File kode `path/file_kode.ext` tidak ditemukan.
 <!-- END_CODE -->
 
 ```
@@ -92,6 +105,7 @@ Menampilkan isi file kode (`.py`, `.js`, `.sql`, `.c`, `.html`, dll.) langsung k
 ```markdown
 ### Contoh Implementasi Python
 <!-- CODE:Data_Portofolio/analisis.py -->
+> File kode `Data_Portofolio/analisis.py` tidak ditemukan.
 <!-- END_CODE -->
 
 ```
@@ -107,6 +121,15 @@ Membaca seluruh heading (`##`, `###`, `####`) di dalam file `.md` yang sama, lal
 * **Penanda:**
 ```markdown
 <!-- AUTO_TOC -->
+  - [1. Playlist YouTube (Kisi-kisi Thumbnail)](#1-playlist-youtube-kisi-kisi-thumbnail)
+  - [2. Include File `.md` Lain (Auto-Sync)](#2-include-file-md-lain-auto-sync)
+  - [3. Auto-Index Folder](#3-auto-index-folder)
+  - [4. Embed Kode Program](#4-embed-kode-program)
+  - [5. Daftar Isi Otomatis (*Table of Contents*)](#5-daftar-isi-otomatis-table-of-contents)
+  - [6. Progress Bar Checklist](#6-progress-bar-checklist)
+  - [7. Statistik Repositori](#7-statistik-repositori)
+  - [8. Embed RSS / Blog Feed](#8-embed-rss-blog-feed)
+  - [9. Broken Link Checker](#9-broken-link-checker)
 <!-- END_AUTO_TOC -->
 
 ```
@@ -117,6 +140,15 @@ Membaca seluruh heading (`##`, `###`, `####`) di dalam file `.md` yang sama, lal
 # Catatan Matematika Diskrit
 
 <!-- AUTO_TOC -->
+  - [1. Playlist YouTube (Kisi-kisi Thumbnail)](#1-playlist-youtube-kisi-kisi-thumbnail)
+  - [2. Include File `.md` Lain (Auto-Sync)](#2-include-file-md-lain-auto-sync)
+  - [3. Auto-Index Folder](#3-auto-index-folder)
+  - [4. Embed Kode Program](#4-embed-kode-program)
+  - [5. Daftar Isi Otomatis (*Table of Contents*)](#5-daftar-isi-otomatis-table-of-contents)
+  - [6. Progress Bar Checklist](#6-progress-bar-checklist)
+  - [7. Statistik Repositori](#7-statistik-repositori)
+  - [8. Embed RSS / Blog Feed](#8-embed-rss-blog-feed)
+  - [9. Broken Link Checker](#9-broken-link-checker)
 <!-- END_AUTO_TOC -->
 
 ## Logika Proposisi
@@ -135,6 +167,7 @@ Menghitung otomatis jumlah kotak centang selesai (`- [x]`) dibanding yang belum 
 * **Penanda:**
 ```markdown
 <!-- PROGRESS -->
+`██████░░░░ 66% (2/3 selesai)`
 <!-- END_PROGRESS -->
 
 ```
@@ -144,6 +177,7 @@ Menghitung otomatis jumlah kotak centang selesai (`- [x]`) dibanding yang belum 
 ```markdown
 ## Progres Tugas Semester 1
 <!-- PROGRESS -->
+`██████░░░░ 66% (2/3 selesai)`
 <!-- END_PROGRESS -->
 
 - [x] Tugas 1 Dasar Pemrograman
@@ -163,6 +197,11 @@ Menampilkan tabel berisi total file `.md`, total kata di seluruh repositori, dan
 * **Penanda:**
 ```markdown
 <!-- REPO_STATS -->
+| Metrik | Jumlah |
+|---|---|
+| Total Dokumen Markdown | **11 file** |
+| Total Kata | **635 kata** |
+| Terakhir Diperbarui | **08 Dec 2026, 01:13 WIB** |
 <!-- END_REPO_STATS -->
 
 ```
@@ -172,6 +211,11 @@ Menampilkan tabel berisi total file `.md`, total kata di seluruh repositori, dan
 ```markdown
 ## Statistik Repositori
 <!-- REPO_STATS -->
+| Metrik | Jumlah |
+|---|---|
+| Total Dokumen Markdown | **11 file** |
+| Total Kata | **635 kata** |
+| Terakhir Diperbarui | **08 Dec 2026, 01:13 WIB** |
 <!-- END_REPO_STATS -->
 
 ```
@@ -187,6 +231,7 @@ Menarik 5 artikel terbaru dari blog (Medium, Dev.to, Substack, WordPress, dll.) 
 * **Penanda:**
 ```markdown
 <!-- RSS:URL_FEED -->
+> Gagal memuat RSS `URL_FEED`: unknown url type: 'URL_FEED'
 <!-- END_RSS -->
 
 ```
@@ -196,6 +241,7 @@ Menarik 5 artikel terbaru dari blog (Medium, Dev.to, Substack, WordPress, dll.) 
 ```markdown
 ## Tulisan Terbaru
 <!-- RSS:https://medium.com/feed/@username -->
+> Gagal memuat RSS `https://medium.com/feed/@username`: HTTP Error 404: Not Found
 <!-- END_RSS -->
 
 ```
