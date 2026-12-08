@@ -157,3 +157,29 @@ Fleksibilitas Fungsi & Operator
 Struktur, Keamanan, & Kompilasi Modern
 ```
 
+# Latihan di [CPP.SH](https://cpp.sh/)
+
+```
+main /* Pintu masuk kebebasan mutlak */
+{} /* apapun yang ada di dalam tanda kurung kurawal adalah area kebebasan dari struktur baku C++ */
+main () /* () menandakan main adalah sebuah fungsi atau perintah*/
+int main return 0; /* int dan return 0; adalah status kepada mesin mencapai nilai 0 (sukses tanpa masalah)*/
+```
+
+**Struktur urutan Lurus** <br>
+C++ mengeksekusi ; secara berurutan dari atas ke bawah di dalam dokumen program <br>
+**Struktur cabang** <br>
+Mengambil keputusan if (jika), else (selain itu), atau switch (sakelar pilihan). dengan cara melompati ***Diskrit*** <br>
+**Struktur Pengulangan atau Looping** <br>
+Mirip seperti mengambil keputusan namun while (selama), for (untuk rentang tertentu), atau do-while. juga dengan cara melompati ***Diskrit*** <br>
+**Struktur Pembungkus / Modularitas** <br>
+Pembungkus Tindakan (Function / Fungsi) <br>
+Pembungkus Data (struct / class) <br>
+
+> Preprocessor Directive ****#**** bukan file header ;)
+Temukan lebih banyak di [CPP](https://cppreference.com/cpp/header)
+
+
+
+
+ 
