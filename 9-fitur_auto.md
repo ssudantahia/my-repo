@@ -200,8 +200,8 @@ Menampilkan tabel berisi total file `.md`, total kata di seluruh repositori, dan
 | Metrik | Jumlah |
 |---|---|
 | Total Dokumen Markdown | **11 file** |
-| Total Kata | **920 kata** |
-| Terakhir Diperbarui | **08 Dec 2026, 01:14 WIB** |
+| Total Kata | **1,008 kata** |
+| Terakhir Diperbarui | **08 Dec 2026, 08:05 WIB** |
 <!-- END_REPO_STATS -->
 
 ```
@@ -214,8 +214,8 @@ Menampilkan tabel berisi total file `.md`, total kata di seluruh repositori, dan
 | Metrik | Jumlah |
 |---|---|
 | Total Dokumen Markdown | **11 file** |
-| Total Kata | **920 kata** |
-| Terakhir Diperbarui | **08 Dec 2026, 01:14 WIB** |
+| Total Kata | **1,008 kata** |
+| Terakhir Diperbarui | **08 Dec 2026, 08:05 WIB** |
 <!-- END_REPO_STATS -->
 
 ```
