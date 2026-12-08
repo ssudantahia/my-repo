@@ -80,6 +80,7 @@ Membuat daftar tautan (link) otomatis ke semua file `.md` yang ada di dalam sebu
 - [Buku Dasar Pemrograman](Universitas%20Siber%20Asia/Informatika/semester_1/Buku-Dasar_Pemrograman.md)
 - [Buku Literasi Ai dan informasi](Universitas%20Siber%20Asia/Informatika/semester_1/Buku-Literasi_Ai_dan_informasi.md)
 - [Buku Matematika Diskrit](Universitas%20Siber%20Asia/Informatika/semester_1/Buku-Matematika_Diskrit.md)
+- [README](Universitas%20Siber%20Asia/Informatika/semester_1/Arsitektur_dan_Pemrograman/README.md)
 <!-- END_AUTO_INDEX -->
 
 ```
@@ -199,9 +200,9 @@ Menampilkan tabel berisi total file `.md`, total kata di seluruh repositori, dan
 <!-- REPO_STATS -->
 | Metrik | Jumlah |
 |---|---|
-| Total Dokumen Markdown | **11 file** |
+| Total Dokumen Markdown | **12 file** |
 | Total Kata | **2,629 kata** |
-| Terakhir Diperbarui | **09 Dec 2026, 00:37 WIB** |
+| Terakhir Diperbarui | **09 Dec 2026, 00:40 WIB** |
 <!-- END_REPO_STATS -->
 
 ```
@@ -213,9 +214,9 @@ Menampilkan tabel berisi total file `.md`, total kata di seluruh repositori, dan
 <!-- REPO_STATS -->
 | Metrik | Jumlah |
 |---|---|
-| Total Dokumen Markdown | **11 file** |
+| Total Dokumen Markdown | **12 file** |
 | Total Kata | **2,629 kata** |
-| Terakhir Diperbarui | **09 Dec 2026, 00:37 WIB** |
+| Terakhir Diperbarui | **09 Dec 2026, 00:40 WIB** |
 <!-- END_REPO_STATS -->
 
 ```
